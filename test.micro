@@ -1,0 +1,7 @@
+inicio
+int x;
+int y;
+x := 5;
+y := 3 + (2 - 1);
+escribir(x, y);
+fin
